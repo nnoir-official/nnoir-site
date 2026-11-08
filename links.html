@@ -88,55 +88,47 @@
       outline:none;
     }
 
-    /* 2. メインボタン */
+    /* 2. メインカード（スマホでも2列・2段） */
     .links{
       width:86%;
       max-width:540px;
-      display:flex;
-      flex-direction:column;
-      gap:16px;
+      display:grid;
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      grid-auto-rows:1fr;
+      gap:8px 10px;
     }
     .link-btn{
       display:flex;
+      flex-direction:column;
       align-items:center;
-      gap:14px;
+      justify-content:center;
+      gap:4px;
       width:100%;
       min-width:0;
-      min-height:66px;
-      padding:14px 20px;
+      min-height:74px;
+      padding:10px 3px;
       border-radius:18px;
       background:var(--pink-bg);
-      color:var(--pink-text);
+      color:#8C2451;
       text-decoration:none;
       font-weight:700;
+      text-align:center;
       box-shadow:0 6px 16px rgba(214,51,126,.18);
       transition:transform .18s ease, box-shadow .18s ease;
       -webkit-tap-highlight-color:transparent;
     }
-    .link-btn .icon{
-      flex:0 0 42px;
-      width:42px;
-      height:42px;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-    }
-    .link-btn .icon svg{width:28px;height:28px;display:block;fill:currentColor;}
-    .link-btn .text{min-width:0;}
     .link-btn .title{
       display:block;
-      font-size:1.05rem;
-      line-height:1.3;
-      overflow-wrap:break-word;
+      font-size:clamp(.84375rem,3.6vw,1rem);
+      line-height:1.35;
+      overflow-wrap:anywhere;
     }
     .link-btn .desc{
       display:block;
-      margin-top:3px;
-      font-size:.72rem;      /* 約11.5px：説明文は小さめ */
+      font-size:clamp(.75rem,3.2vw,.8125rem);
       font-weight:600;
       line-height:1.4;
-      opacity:.85;
-      overflow-wrap:break-word;
+      overflow-wrap:anywhere;
     }
     .link-btn:hover,
     .link-btn:focus-visible,
@@ -147,7 +139,7 @@
     }
     /* アクセント（形・サイズは他と同一、色だけ変更） */
     .link-btn.accent{
-      background:var(--accent-bg);
+      background:#CE296C;
       color:#ffffff;
       box-shadow:0 8px 20px rgba(233,60,135,.45);
     }
@@ -155,6 +147,10 @@
     .link-btn.accent:focus-visible,
     .link-btn.accent:active{
       box-shadow:0 12px 26px rgba(233,60,135,.55);
+    }
+    .link-btn:focus-visible{
+      outline:3px solid #8C2451;
+      outline-offset:3px;
     }
 
     /* 3. 小テキストリンク */
@@ -244,37 +240,31 @@
 
   </nav>
 
-  <!-- 2. メインボタン -->
+  <!-- 2. メインカード -->
   <nav class="links" aria-label="N-noir 各種リンク">
+    <a class="link-btn accent" href="https://nnoir-official.booth.pm/items/9093196"
+       target="_blank" rel="noopener">
+      <span class="title">ふたりの漫画集 🎀</span>
+      <span class="desc">BOOTH｜PDF・400円</span>
+    </a>
+
+    <a class="link-btn" href="https://www.pixiv.net/users/130286874"
+       target="_blank" rel="noopener">
+      <span class="title">ふたりの日常をのぞく♡</span>
+      <span class="desc">pixiv｜無料で読める4コマ</span>
+    </a>
 
     <a class="link-btn" href="https://note.com/nnoir_official"
-       target="_blank" rel="noopener" aria-label="Note を開く">
-      <span class="icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path d="M0 .279c4.623 0 10.953-.235 15.498-.117 6.099.156 8.39 2.813 8.468 9.374.077 3.71 0 14.335 0 14.335h-6.598c0-9.296.04-10.83 0-13.759-.078-2.578-.814-3.807-2.795-4.041-2.097-.235-7.975-.04-7.975-.04v17.84H0Z"/>
-        </svg>
-      </span>
-      <span class="text">
-        <span class="title">Note</span>
-        <!-- お知らせ文言：ここを編集（Note） -->
-        <span class="desc">4コマ漫画＆地雷系コラム 連載中🖤</span>
-      </span>
+       target="_blank" rel="noopener">
+      <span class="title">ふたりの読みもの</span>
+      <span class="desc">note｜漫画とコラム</span>
     </a>
 
-    <a class="link-btn accent" href="https://store.line.me/stickershop/author/6254083/ja"
-       target="_blank" rel="noopener" aria-label="最新スタンプを開く">
-      <span class="icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-          <path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/>
-        </svg>
-      </span>
-      <span class="text">
-        <span class="title">最新スタンプ</span>
-        <!-- お知らせ文言：ここを編集（LINEスタンプ） -->
-        <span class="desc">なう＆ねるのLINEスタンプ発売中♡</span>
-      </span>
+    <a class="link-btn" href="https://store.line.me/stickershop/author/6254083/ja"
+       target="_blank" rel="noopener">
+      <span class="title">トークでもいっしょ♡</span>
+      <span class="desc">LINEスタンプ</span>
     </a>
-
   </nav>
 
   <!-- 3. 小テキストリンク -->
