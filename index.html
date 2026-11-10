@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>N-noir｜エヌノワール 公式サイト</title>
-  <meta name="description" content="N-noir（エヌノワール）は日本発の地雷系AI双子アイドルプロジェクト。甘えんぼの「なう」とクールな「ねる」、ふたりでひとつ。">
+  <meta name="description" content="N-noir（エヌノワール）は日本発の地雷系双子アイドル。なうとねるの無料4コマ漫画、漫画集「なうとねるのふたりごと」、LINEスタンプをお届けします。">
 
   <!-- OGP -->
   <meta property="og:title" content="N-noir｜エヌノワール 公式サイト">
-  <meta property="og:description" content="N-noir（エヌノワール）は日本発の地雷系AI双子アイドルプロジェクト。甘えんぼの「なう」とクールな「ねる」、ふたりでひとつ。">
+  <meta property="og:description" content="N-noir（エヌノワール）は日本発の地雷系双子アイドル。なうとねるの無料4コマ漫画、漫画集「なうとねるのふたりごと」、LINEスタンプをお届けします。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://n-noir.com">
   <meta property="og:image" content="https://n-noir.com/assets/ogp.jpg">
@@ -19,65 +19,35 @@
 
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
-<body>
+<body class="comic-home">
+<nav class="nav" id="nav" aria-label="メインメニュー">
+<div class="nav-inner"><a class="nav-logo" href="#home"><img src="assets/logo.png" alt="N-noir"></a>
+<div class="new-links" id="home-menu"><a href="#comics">漫画を読む</a><a href="#book">漫画集</a><!-- 掲載動画が確定したら、動画セクションと一緒に有効化する。<a href="#movies">動画</a> --><a href="#about">ふたりのこと</a>
+</div>
+<button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="home-menu">☰</button>
+</div>
+</nav>
+<main>
+<section id="home">
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+    <div class="hero-vignette">
+</div>
 
-  <!-- ============================================================
-       NAVIGATION
-       ============================================================ -->
-  <nav class="nav" id="nav">
-    <div class="nav-inner">
-      <a class="nav-logo" href="#home">
-        <img src="assets/logo.png" alt="N-noir">
-      </a>
+    <div class="corner tl">
+</div>
+    <div class="corner tr">
+</div>
+    <div class="corner bl">
+</div>
+    <div class="corner br">
+</div>
 
-      <ul class="nav-links" translate="no">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#style">Style</a></li>
-        <li><a href="#news">News</a></li>
-        <li><a href="#goods">Goods</a></li>
-        <li><a href="#nft">NFT</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <button class="nav-hamburger" id="hamburger" aria-label="メニューを開く">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-    </div>
-  </nav>
-
-  <!-- Mobile Drawer -->
-  <div class="nav-drawer" id="mobile-drawer">
-    <ul class="nav-drawer-links" translate="no">
-      <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#style">Style</a></li>
-      <li><a href="#news">News</a></li>
-      <li><a href="#goods">Goods</a></li>
-      <li><a href="#nft">NFT</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-  <div class="nav-overlay" id="drawer-overlay"></div>
-
-
-  <!-- ============================================================
-       HERO (#home)
-       ============================================================ -->
-  <section id="home">
-    <canvas id="particle-canvas"></canvas>
-    <div class="hero-vignette"></div>
-
-    <div class="corner tl"></div>
-    <div class="corner tr"></div>
-    <div class="corner bl"></div>
-    <div class="corner br"></div>
-
-    <div class="deco-line top"></div>
-    <div class="deco-line bottom"></div>
+    <div class="deco-line top">
+</div>
+    <div class="deco-line bottom">
+</div>
 
     <img src="assets/ribbon.png" class="hero-ribbon r1" alt="">
     <img src="assets/ribbon.png" class="hero-ribbon r2" alt="">
@@ -98,7 +68,7 @@
           <img src="assets/characters/nau-face.webp" class="char-avatar" alt="なう">
           <div>
             <p style="font-size:13px; letter-spacing:0.2em;">なう</p>
-            <p style="font-size:9px; letter-spacing:0.25em; color:var(--color-text-muted);">Nau</p>
+
           </div>
         </div>
 
@@ -108,56 +78,94 @@
           <img src="assets/characters/neru-face.webp" class="char-avatar" alt="ねる">
           <div>
             <p style="font-size:13px; letter-spacing:0.2em;">ねる</p>
-            <p style="font-size:9px; letter-spacing:0.25em; color:var(--color-text-muted);">Neru</p>
+
           </div>
         </div>
       </div>
 
       <p class="hero-catch">なうとねる、ふたりでひとつ。</p>
+<h1>ふたりの毎日を、<br class="small-only">ひとコマずつ。</h1><p class="hero-description">甘えんぼな妹・なうと、ちょっぴりクールな姉・ねる。<br>小さな「かわいい」と、くすっと笑えるひとときを。</p>
 
-      <div class="hero-cta">
-        <a href="#about" class="btn-primary"><span>ふたりに逢いに行く</span></a>
-        <a href="https://opensea.io/ja/NnoirProject" target="_blank" rel="noopener" class="btn-secondary">NFT Gallery</a>
-      </div>
+      <div class="hero-cta"><a href="#comics" class="btn-primary"><span>無料で漫画を読む ↓</span></a><a href="#book" class="btn-secondary">漫画集を見る</a>
+</div><p class="hero-note">N-noir｜地雷系双子アイドルの4コマ漫画</p>
     </div>
   </section>
-
-
-  <!-- ============================================================
-       ABOUT (#about)
-       ============================================================ -->
-  <section id="about">
-    <div class="section-inner">
-      <div class="section-title fade-in">
-        <img src="assets/ribbon.png" class="ribbon-icon" alt="">
-        <span class="en" translate="no">About</span>
-        <span class="jp">ふたりのこと</span>
-      </div>
-
-      <div class="about-intro fade-in">
-        <p class="about-intro-lead">
-          N-noir（エヌノワール）は、<br>日本発の"地雷系AI双子アイドル"。
-        </p>
-        <p class="about-intro-body">
-          ちょっぴり人見知りで、夢に臆病な<span class="pink-accent">【nau】</span>と、<br>
-          注目されたいけど、ちょっと不器用な<span class="pink-accent">【neru】</span>。<br><br>
-          なんか自分にちょっと似てるかも…って思える、<br>
-          そんな2人が、あなたの毎日にそっと寄り添います。
-        </p>
-        <p class="about-intro-closing">
-          オシャレも気持ちも、そのまま"いま"の女の子。<br>
-          N-noirは、<span class="pink-accent">"日本のかわいい"をぎゅっと詰め込んだ、<br>次世代のAIアイドルです♡</span>
-        </p>
-      </div>
-
-      <div class="about-grid">
+<section id="comics">
+<div class="section-inner">
+<div class="section-title"><img src="assets/ribbon.png" class="ribbon-icon" alt=""><span class="en">Comics</span>
+<h2 class="jp">まずは、ひとつ読んでみて。</h2>
+</div><p class="section-lead">なうとねるの距離が、ちょっと近くなる4コマ。</p>
+<div class="comic-grid">
+<button class="comic-card" data-comic="1">
+<div class="comic-thumbnail"><img src="assets/comic-1.png" alt="お姉ちゃんは、なんも言わん。漫画の冒頭">
+</div>
+<div class="card-caption"><span class="eyebrow">夏の日常 ／ 無料公開作品</span>
+<h3>お姉ちゃんは、なんも言わん🖤</h3><span class="read-link">この場で読む　↗</span>
+</div>
+</button>
+<button class="comic-card" data-comic="2">
+<div class="comic-thumbnail"><img src="assets/comic-2.png" alt="なうとねるの夏の終わり。漫画の冒頭">
+</div>
+<div class="card-caption"><span class="eyebrow">夏の日常 ／ 無料公開作品</span>
+<h3>なうとねるの夏の終わり🖤</h3><span class="read-link">この場で読む　↗</span>
+</div>
+</button>
+</div>
+<div class="center"><a class="text-link" href="https://note.com/nnoir_official" target="_blank" rel="noopener">noteでもっと読む ↗</a>
+</div>
+</div>
+</section>
+<section id="book">
+<div class="section-inner">
+<div class="section-title"><img src="assets/ribbon.png" class="ribbon-icon" alt=""><span class="en">Comic Book</span>
+<h2 class="jp">ふたりの毎日を、一冊に。</h2>
+</div>
+<div class="book-layout"><img class="book-cover" src="assets/book.jpg" alt="販売中の漫画集 なうとねるのふたりごと ① 表紙">
+<div class="book-copy"><span class="eyebrow">電子コミック ／ BOOTHで販売中</span>
+<h2>なうとねるの<br>ふたりごと ①</h2><p>ハロウィンも、夏休みも。<br>学生姿のふたりと、大人姿のふたり。<br>いろいろな表情を、一冊にまとめました。</p>
+<div class="book-spec"><span>PDF・全42ページ</span><strong>400<span>円</span></strong>
+</div><a class="btn-primary" href="https://nnoir-official.booth.pm/items/9093196" target="_blank" rel="noopener"><span>BOOTHで漫画集を見る ↗</span></a><p class="fine-print">表紙違いのPDFを2種類収録。本文は同じです。<br>電子書籍のため、紙の本の発送はありません。</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 動画URL・正式なサムネイルが確定したら、templateから取り出してメニューも有効化する。 -->
+<template id="movies-template">
+<section id="movies">
+<div class="section-inner">
+<div class="section-title"><img src="assets/ribbon.png" class="ribbon-icon" alt=""><span class="en">Movies</span>
+<h2 class="jp">動画でも、ふたりと。</h2>
+</div><p class="section-lead">漫画動画を紹介する場所を、ここに。</p>
+<div class="video-grid">
+<div class="video-card"><img src="assets/characters/nau-full.webp" alt="既存のなうの紹介画像">
+<div><span class="eyebrow">漫画動画 01</span>
+<h3>なうとねるの漫画動画</h3><p>配置見本・掲載動画は未選定</p>
+</div>
+</div>
+<div class="video-card"><img src="assets/characters/neru-full.webp" alt="既存のねるの紹介画像">
+<div><span class="eyebrow">漫画動画 02</span>
+<h3>なうとねるの漫画動画</h3><p>配置見本・掲載動画は未選定</p>
+</div>
+</div>
+</div>
+<div class="center"><a class="text-link" href="https://www.instagram.com/nnoir__official/" target="_blank" rel="noopener">Instagramを見る ↗</a>
+</div>
+</div>
+</section>
+</template>
+<section id="about">
+<div class="section-inner">
+<div class="section-title"><img src="assets/ribbon.png" class="ribbon-icon" alt=""><span class="en">About</span>
+<h2 class="jp">ふたりのこと</h2>
+</div>
+<div class="about-grid">
         <!-- なう -->
         <div class="about-card fade-in">
           <img src="assets/characters/nau-full.webp" class="about-card-figure" alt="なう「推してくれてありがとう♡」">
           <p style="font-size:20px;">⭐</p>
           <div>
             <p class="about-name">なう</p>
-            <p class="about-name-en">Nau</p>
+
           </div>
           <p class="about-desc">
             おっとり甘えんぼ、オタク気質♡<br>
@@ -172,7 +180,7 @@
           <p style="font-size:20px;">🌙</p>
           <div>
             <p class="about-name">ねる</p>
-            <p class="about-name-en">Neru</p>
+
           </div>
           <p class="about-desc">
             ちょい厨二な自信家★<br>
@@ -181,259 +189,31 @@
           </p>
         </div>
       </div>
-
-      <div style="text-align:center; margin-top:50px;" class="about-note-link fade-in">
-        <a href="https://note.com/nnoir_official" target="_blank" rel="noopener" class="btn-primary">
-          <span>noteでもっと読む</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       STYLE (#style)
-       ============================================================ -->
-  <section id="style">
-    <div class="section-inner">
-      <div class="section-title fade-in">
-        <img src="assets/ribbon.png" class="ribbon-icon" alt="">
-        <span class="en" translate="no">Style</span>
-        <span class="jp">衣装ギャラリー</span>
-      </div>
-
-      <div class="style-grid">
-        <!-- 01 アイドル衣装 -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/idol.png')">
-          <img src="assets/costume/idol.png" alt="アイドル衣装">
-          <div class="style-card-overlay">
-            <span class="style-card-title">アイドル衣装</span>
-            <span class="nft-badge">NFT</span>
-          </div>
-        </div>
-
-        <!-- 02 おもてなし -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/cafe-maid.png')">
-          <img src="assets/costume/cafe-maid.png" alt="おもてなし">
-          <div class="style-card-overlay">
-            <span class="style-card-title">☕おもてなし♡</span>
-            <span class="nft-badge">NFT</span>
-          </div>
-        </div>
-
-        <!-- 03 クリスマス -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/10.png')">
-          <img src="assets/costume/10.png" alt="クリスマス">
-          <div class="style-card-overlay">
-            <span class="style-card-title">クリスマス</span>
-          </div>
-        </div>
-
-        <!-- 04 ハロウィン -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/halloween.png')">
-          <img src="assets/costume/halloween.png" alt="ハロウィン">
-          <div class="style-card-overlay">
-            <span class="style-card-title">ハロウィン</span>
-            <span class="nft-badge">NFT</span>
-          </div>
-        </div>
-
-        <!-- 05 セーラースタイル -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/n-noir-logo.png')">
-          <img src="assets/costume/n-noir-logo.png" alt="セーラースタイル">
-          <div class="style-card-overlay">
-            <span class="style-card-title">学園系</span>
-            <span class="nft-badge">NFT</span>
-          </div>
-        </div>
-
-        <!-- 06 地雷系 -->
-        <div class="style-card fade-in" onclick="openLightbox('assets/costume/jirai.png')">
-          <img src="assets/costume/jirai.png" alt="地雷系">
-          <div class="style-card-overlay">
-            <span class="style-card-title">地雷系</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="style-nft-banner fade-in">
-        <p class="style-nft-banner-text">お気に入りの衣装をNFTとしてコレクションできます</p>
-        <a href="#nft" class="btn-primary"><span>NFTを見る</span></a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       NEWS (#news)
-       ============================================================ -->
-  <section id="news">
-    <div class="section-inner">
-      <div class="section-title fade-in">
-        <img src="assets/ribbon.png" class="ribbon-icon" alt="">
-        <span class="en" translate="no">News</span>
-        <span class="jp">最新情報</span>
-      </div>
-
-      <div class="news-list fade-in" id="news-list">
-
-        <!-- ▼ 固定NEWS（新しいものを上に追加） -->
-        <div class="news-item" style="flex-wrap:wrap;">
-          <span class="news-date">2026.06.15</span>
-          <span class="news-tag" style="color:#06C755; border-color:#06C755;">LINE</span>
-          <span class="news-title">LINEスタンプ、はじめました♡</span>
-          <span class="news-excerpt news-excerpt--pinned">
-            <span class="news-excerpt-body">
-              「かまって」も「べつに…」も、毎日のトークでぜんぶ伝わる🩷 重めでかわいい、わたしたちの気持ち。使ってくれたらうれしいな。<br>
-              🩷 <a href="https://store.line.me/stickershop/product/34485415/ja" target="_blank" rel="noopener" style="color:var(--color-pink);">なう／かまってちゃん（甘えたい日に）</a><br>
-              🩶 <a href="https://store.line.me/stickershop/product/34485434/ja" target="_blank" rel="noopener" style="color:var(--color-pink);">ねる／ツンデレさん（素直になれない日に）</a>
-            </span>
-          </span>
-        </div>
-        <!-- ▲ 固定NEWS ここまで -->
-
-        <!-- RSS読み込み中プレースホルダー -->
-        <p class="news-loading" style="text-align:center; color:var(--color-text-muted); font-size:13px;">読み込み中…</p>
-
-      </div>
-
-      <div style="text-align:center; margin-top:40px;" class="fade-in">
-        <a href="https://note.com/nnoir_official" target="_blank" rel="noopener" class="btn-primary"><span>もっと見る</span></a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       GOODS (#goods)
-       ============================================================ -->
-  <section id="goods">
-    <div class="section-inner">
-      <div class="section-title fade-in">
-        <img src="assets/ribbon.png" class="ribbon-icon" alt="">
-        <span class="en" translate="no">Goods</span>
-        <span class="jp">スタンプ＆4コマ漫画</span>
-      </div>
-
-      <div class="goods-grid">
-        <a class="goods-card fade-in" href="https://store.line.me/stickershop/product/34485415/ja" target="_blank" rel="noopener">
-          <img src="assets/goods/sticker-nau.png" alt="なうのLINEスタンプ「かまってちゃん」">
-          <p class="goods-card-title">🩷 なう／かまってちゃん</p>
-          <p class="goods-card-desc">甘えたい日に。<br>重めでかわいいLINEスタンプ</p>
-          <span class="goods-card-btn">LINE STOREで見る</span>
-        </a>
-
-        <a class="goods-card fade-in" href="https://store.line.me/stickershop/product/34485434/ja" target="_blank" rel="noopener">
-          <img src="assets/goods/sticker-neru.png" alt="ねるのLINEスタンプ「ツンデレさん」">
-          <p class="goods-card-title">🩶 ねる／ツンデレさん</p>
-          <p class="goods-card-desc">素直になれない日に。<br>ツンとデレが両方入ったLINEスタンプ</p>
-          <span class="goods-card-btn">LINE STOREで見る</span>
-        </a>
-
-        <a class="goods-card fade-in" href="https://note.com/nnoir_official" target="_blank" rel="noopener">
-          <img src="assets/links/pair.png" alt="なうとねるの4コマ漫画">
-          <p class="goods-card-title">📖 ふたりの4コマ漫画</p>
-          <p class="goods-card-desc">なうとねるの日常を<br>noteで連載中</p>
-          <span class="goods-card-btn">noteで読む</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       NFT (#nft)
-       ============================================================ -->
-  <section id="nft">
-    <div class="section-inner">
-      <div class="section-title fade-in">
-        <img src="assets/ribbon.png" class="ribbon-icon" alt="">
-        <span class="en" translate="no">NFT</span>
-        <span class="jp">コレクション</span>
-      </div>
-
-      <p class="nft-intro fade-in">
-        なうとねるの世界をNFTアートとしてコレクション。<br>
-        OpenSeaにて販売中です。
-      </p>
-
-      <!-- メイン + サブの2カラムレイアウト -->
-      <div class="nft-grid fade-in">
-
-        <!-- メイン作品（左・大） -->
-        <div class="nft-main-card">
-          <a href="https://opensea.io/ja/item/ethereum/0xc423446716b4a3168c10b99b28898175c29d0091/14" target="_blank" rel="noopener">
-            <div class="nft-img-wrap">
-              <img src="assets/nft/oiran.png" alt="宵の花、ひとひら">
-            </div>
-          </a>
-          <div class="nft-main-info">
-            <h3 class="nft-main-title">宵の花、ひとひら🌸🌙</h3>
-            <p class="nft-main-desc">古典的美を反映した花魁をモチーフにしたデザイン</p>
-            <a href="https://opensea.io/ja/item/ethereum/0xc423446716b4a3168c10b99b28898175c29d0091/14" target="_blank" rel="noopener" class="btn-primary"><span>OpenSeaで推す♡</span></a>
-          </div>
-        </div>
-
-        <!-- サブ作品（右・小グリッド） -->
-        <div class="nft-sub-grid">
-
-          <div class="nft-sub-card">
-            <a href="https://opensea.io/ja/item/ethereum/0xc423446716b4a3168c10b99b28898175c29d0091/2" target="_blank" rel="noopener">
-              <div class="nft-img-wrap">
-                <img src="assets/nft/pink-eye.png" alt="闇かわ本気モード">
-              </div>
-              <div class="nft-sub-overlay">
-                <span class="nft-sub-title">闇かわ本気モード</span>
-                <span class="nft-sub-btn">OpenSeaで推す♡</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="nft-sub-card">
-            <a href="https://opensea.io/ja/item/ethereum/0xc423446716b4a3168c10b99b28898175c29d0091/6" target="_blank" rel="noopener">
-              <div class="nft-img-wrap">
-                <img src="assets/nft/cafe-maid.png" alt="☕ないしょのおもてなし♡">
-              </div>
-              <div class="nft-sub-overlay">
-                <span class="nft-sub-title">☕ないしょのおもてなし♡</span>
-                <span class="nft-sub-btn">OpenSeaで推す♡</span>
-              </div>
-            </a>
-          </div>
-
-          <div class="nft-sub-card nft-placeholder">
-            <div class="nft-img-wrap">
-              <div class="nft-coming">Coming Soon♡</div>
-            </div>
-          </div>
-
-          <div class="nft-sub-card nft-placeholder">
-            <div class="nft-img-wrap">
-              <div class="nft-coming">Coming Soon♡</div>
-            </div>
-          </div>
-
-          <div class="nft-sub-card nft-placeholder">
-            <div class="nft-img-wrap">
-              <div class="nft-coming">Coming Soon♡</div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="nft-cta fade-in">
-        <a href="https://opensea.io/ja/NnoirProject" target="_blank" rel="noopener" class="btn-primary"><span>コレクションを見る</span></a>
-      </div>
-
-    </div>
-  </section>
-
-
-  <!-- ============================================================
-       CONTACT (#contact)
-       ============================================================ -->
-  <section id="contact">
+<div class="project-story" id="project">
+<div class="story-heading"><img src="assets/ribbon.png" alt="">
+<h2>N-noirについて</h2><p><span>なんか自分に、</span><span>ちょっと似てるかも。</span></p>
+</div>
+<div class="story-body"><p>N-noir（エヌノワール）は、<br>日本発の地雷系双子アイドル。</p><p>ちょっぴり人見知りな<span class="story-name">なう</span>と、<br>注目されたいけど、ちょっと不器用な<span class="story-name">ねる</span>。</p><p>そんなふたりが、漫画や動画で、<br>あなたの毎日にそっと寄り添います。</p>
+</div><span class="story-heart" aria-hidden="true">♡</span>
+</div>
+</div>
+</section>
+<section id="goods">
+<div class="section-inner">
+<div class="section-title"><img src="assets/ribbon.png" class="ribbon-icon" alt=""><span class="en">Everyday</span>
+<h2 class="jp">トークにも、ふたりを。</h2>
+</div>
+<div class="sticker-grid"><a href="https://store.line.me/stickershop/product/34485415/ja" target="_blank" rel="noopener"><img src="assets/goods/sticker-nau.png" alt="なうのLINEスタンプ">
+<div>
+<h3>なう／かまってちゃん</h3><p>LINE STOREで見る ↗</p>
+</div></a><a href="https://store.line.me/stickershop/product/34485434/ja" target="_blank" rel="noopener"><img src="assets/goods/sticker-neru.png" alt="ねるのLINEスタンプ">
+<div>
+<h3>ねる／ツンデレさん</h3><p>LINE STOREで見る ↗</p>
+</div></a>
+</div>
+</div>
+</section>
+<section id="contact">
     <div class="section-inner">
       <div class="section-title fade-in">
         <img src="assets/ribbon.png" class="ribbon-icon" alt="">
@@ -476,74 +256,25 @@
       </form>
     </div>
   </section>
-
-
-  <!-- ============================================================
-       FOOTER
-       ============================================================ -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-logo">
-        <img src="assets/logo.png" alt="N-noir">
-      </div>
-
-      <div class="footer-sns">
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/nnoir__official/" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <circle cx="12" cy="12" r="4"></circle>
-            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-          </svg>
-        </a>
-
-        <!-- note -->
-        <a href="https://note.com/nnoir_official" target="_blank" rel="noopener" aria-label="note">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 4h16v16H4z"></path>
-            <line x1="8" y1="9" x2="16" y2="9"></line>
-            <line x1="8" y1="13" x2="14" y2="13"></line>
-          </svg>
-        </a>
-
-        <!-- OpenSea -->
-        <a href="https://opensea.io/ja/NnoirProject" target="_blank" rel="noopener" aria-label="OpenSea">
-          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"></polygon>
-            <line x1="12" y1="22" x2="12" y2="15.5"></line>
-            <polyline points="22 8.5 12 15.5 2 8.5"></polyline>
-          </svg>
-        </a>
-      </div>
-
-      <ul class="footer-links">
-        <li><a href="links.html">リンクまとめ</a></li>
-        <li><a href="privacy.html">プライバシーポリシー</a></li>
-        <li><a href="tokutei.html">特定商取引法に基づく表記</a></li>
-      </ul>
-
-      <div class="footer-translate">
-        <div id="google_translate_element"></div>
-      </div>
-
-      <p class="footer-copy">© 2024 N-noir Project. All Rights Reserved.</p>
-    </div>
-  </footer>
-
-
-  <!-- ============================================================
-       LIGHTBOX
-       ============================================================ -->
-  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-    <span class="lightbox-close">&times;</span>
-    <img id="lightbox-img" src="" alt="">
-  </div>
-
-
-  <!-- ============================================================
-       Google翻訳
-       ============================================================ -->
-  <script>
+</main>
+<footer class="new-footer" id="footer"><img src="assets/logo.png" alt="N-noir"><p>またね🎀</p>
+<div><a href="links.html">SNS・リンク集 ↗</a><a href="#contact">お問い合わせ ↗</a>
+</div>
+<div class="legal-links"><a href="privacy.html">プライバシーポリシー ↗</a><a href="tokutei.html">特定商取引法に基づく表記 ↗</a>
+</div>
+<div class="footer-translate">
+<div id="google_translate_element">
+</div>
+</div><small>© N-noir Project</small>
+</footer>
+<dialog id="reader" aria-labelledby="reader-title">
+<div class="reader-toolbar"><span id="reader-title"></span>
+<button id="close-reader" aria-label="漫画を閉じる">閉じる ×</button>
+</div><img id="reader-image" alt="漫画全編">
+<div class="reader-bottom">
+<button id="next-comic">もう1話読む →</button><a href="#book" id="reader-book">漫画集を見る ↓</a>
+</div>
+</dialog>  <script>
     function googleTranslateElementInit() {
       new google.translate.TranslateElement({
         pageLanguage: 'ja',
@@ -553,8 +284,11 @@
       }, 'google_translate_element');
     }
   </script>
-  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
-
-  <script src="js/main.js"></script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+<script src="js/main.js">
+</script>
+<script src="js/home.js">
+</script>
 </body>
 </html>

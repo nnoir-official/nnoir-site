@@ -25,6 +25,8 @@ const drawerLinks  = document.querySelectorAll('.nav-drawer-links a');
 
 function openDrawer() {
   hamburger.classList.add('active');
+  hamburger.setAttribute('aria-expanded', 'true');
+  hamburger.setAttribute('aria-label', 'メニューを閉じる');
   drawer.classList.add('open');
   overlay.classList.add('open');
   document.body.style.overflow = 'hidden';
@@ -32,16 +34,18 @@ function openDrawer() {
 
 function closeDrawer() {
   hamburger.classList.remove('active');
+  hamburger.setAttribute('aria-expanded', 'false');
+  hamburger.setAttribute('aria-label', 'メニューを開く');
   drawer.classList.remove('open');
   overlay.classList.remove('open');
   document.body.style.overflow = '';
 }
 
-hamburger.addEventListener('click', () => {
+hamburger?.addEventListener('click', () => {
   drawer.classList.contains('open') ? closeDrawer() : openDrawer();
 });
 
-overlay.addEventListener('click', closeDrawer);
+overlay?.addEventListener('click', closeDrawer);
 
 drawerLinks.forEach(link => {
   link.addEventListener('click', closeDrawer);
@@ -75,12 +79,20 @@ function openLightbox(src) {
 }
 
 function closeLightbox() {
-  document.getElementById('lightbox').classList.remove('open');
+  const lightbox = document.getElementById('lightbox');
+  if (!lightbox) return;
+  lightbox.classList.remove('open');
   document.body.style.overflow = '';
 }
 
 document.addEventListener('keydown', (e) => {
-  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'Escape') {
+    closeLightbox();
+    if (drawer?.classList.contains('open')) {
+      closeDrawer();
+      hamburger.focus();
+    }
+  }
 });
 
 /* ----------------------------------------------------------
