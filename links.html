@@ -153,6 +153,17 @@
       outline-offset:3px;
     }
 
+    /* ゲームの補足は13文字。小さい画面では外側の余白を先に使う。 */
+    .link-btn.accent .desc{
+      font-size:clamp(.6875rem,3.04vw,.8125rem);
+    }
+    @media (max-width:374px){
+      .links{
+        width:min(322px,calc(100% - 12px));
+        column-gap:6px;
+      }
+    }
+
     /* 3. 小テキストリンク */
     .mini-links{
       display:flex;
@@ -242,15 +253,15 @@
 
   <!-- 2. メインカード -->
   <nav class="links" aria-label="N-noir 各種リンク">
-    <a class="link-btn accent" href="https://nnoir-official.booth.pm/items/9093196"
+    <a class="link-btn accent" href="https://ribbonjan.n-noir.com/"
        target="_blank" rel="noopener">
-      <span class="title">ふたりの漫画集 🎀</span>
-      <span class="desc">BOOTH｜PDF・400円</span>
+      <span class="title">なうねるの りぼん雀！</span>
+      <span class="desc">無料で遊べる絵合わせゲーム</span>
     </a>
 
     <a class="link-btn" href="https://www.pixiv.net/users/130286874"
        target="_blank" rel="noopener">
-      <span class="title">ふたりの日常をのぞく♡</span>
+      <span class="title">ふたりの漫画集 🎀</span>
       <span class="desc">pixiv｜無料で読める4コマ</span>
     </a>
 
